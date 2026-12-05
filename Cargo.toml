@@ -1,0 +1,9 @@
+[package]
+name = "lguess"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lilyco = { version = "0.3.9", features = ["web"] }
+rand = "0.10.4"
+serde_json = "1.0.154"
